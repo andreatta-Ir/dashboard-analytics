@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Analytics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Cabeçalho -->
+        <header class="dashboard-header">
+            <h1>📊 Dashboard Analytics</h1>
+            <div class="header-info">
+                <span id="current-date"></span>
+                <div class="user-profile">👤 Admin</div>
+            </div>
+        </header>
+
+        <!-- Cards de Métricas -->
+        <section class="metrics-cards">
+            <div class="card">
+                <div class="card-icon">💰</div>
+                <div class="card-content">
+                    <h3>Receita Total</h3>
+                    <p class="card-value">R$ 125.430</p>
+                    <span class="card-change positive">+12%</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">👥</div>
+                <div class="card-content">
+                    <h3>Usuários</h3>
+                    <p class="card-value">2.847</p>
+                    <span class="card-change positive">+8%</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">🛒</div>
+                <div class="card-content">
+                    <h3>Vendas</h3>
+                    <p class="card-value">324</p>
+                    <span class="card-change positive">+5%</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <div class="card-content">
+                    <h3>Conversão</h3>
+                    <p class="card-value">3.2%</p>
+                    <span class="card-change negative">-1%</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gráficos -->
+        <section class="charts-grid">
+            <!-- Gráfico de Linha -->
+            <div class="chart-container">
+                <h3>Receita Mensal (2024)</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+
+            <!-- Gráfico de Barras -->
+            <div class="chart-container">
+                <h3>Vendas por Categoria</h3>
+                <canvas id="barChart"></canvas>
+            </div>
+
+            <!-- Gráfico de Pizza -->
+            <div class="chart-container">
+                <h3>Distribuição de Tráfego</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+            <!-- Gráfico de Rosca -->
+            <div class="chart-container">
+                <h3>Metas do Trimestre</h3>
+                <canvas id="doughnutChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Tabela de Dados -->
+        <section class="data-table">
+            <h3>Últimas Transações</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Cliente</th>
+                        <th>Data</th>
+                        <th>Valor</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#001</td>
+                        <td>João Silva</td>
+                        <td>15/01/2024</td>
+                        <td>R$ 1.250,00</td>
+                        <td><span class="status completed">Concluído</span></td>
+                    </tr>
+                    <tr>
+                        <td>#002</td>
+                        <td>Maria Santos</td>
+                        <td>14/01/2024</td>
+                        <td>R$ 890,00</td>
+                        <td><span class="status pending">Pendente</span></td>
+                    </tr>
+                    <tr>
+                        <td>#003</td>
+                        <td>Pedro Costa</td>
+                        <td>14/01/2024</td>
+                        <td>R$ 2.150,00</td>
+                        <td><span class="status completed">Concluído</span></td>
+                    </tr>
+                    <tr>
+                        <td>#004</td>
+                        <td>Ana Oliveira</td>
+                        <td>13/01/2024</td>
+                        <td>R$ 540,00</td>
+                        <td><span class="status cancelled">Cancelado</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
